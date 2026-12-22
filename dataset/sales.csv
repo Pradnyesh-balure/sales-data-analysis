@@ -1,0 +1,606 @@
+Order_ID,Order_Date,Product,Category,City,Region,Quantity,Unit_Price,Unit_Cost,Customer_ID,Payment_Method
+ORD-000001,2024-05-16,Backpack,Accessories,Jaipur,North,4,1002,722.0,CUS-0072,UPI
+ORD-000002,2025-05-14,Backpack,Accessories,Bhopal,Central,1,3133,1785.8,CUS-0016,UPI
+ORD-000003,2024-02-12,Office Chair,Furniture,Mumbai,West,9,8639,5947.64,CUS-0215,Credit Card
+ORD-000004,2023-01-14,Cotton T-Shirt,Clothing,Kolkata,East,3,684,503.54,CUS-0217,Debit Card
+ORD-000005,2024-11-20,Study Desk,Furniture,Lucknow,North,2,9527,7337.3,CUS-0048,Cash
+ORD-000006,2023-03-30,Bluetooth Speaker,Electronics,Ahmedabad,West,8,2608,1796.54,CUS-0275,UPI
+ORD-000007,2025-01-10,Cookware Set,Home & Kitchen,Jaipur,North,10,4201,3111.95,CUS-0099,UPI
+ORD-000008,2023-06-13,Wireless Mouse,Electronics,Bhubaneswar,East,4,733,533.48,CUS-0052,Cash
+ORD-000009,2023-11-30,Study Desk,Furniture,Chennai,South,6,16415,12177.39,CUS-0182,Credit Card
+ORD-000010,2023-12-17,Backpack,Accessories,Pune,West,9,1192,822.6,CUS-0126,Credit Card
+ORD-000011,2024-03-25,Cotton T-Shirt,Clothing,Bengaluru,South,6,676,525.65,CUS-0029,Credit Card
+ORD-000012,2024-03-08,Wireless Mouse,Electronics,Ahmedabad,West,10,910,556.54,CUS-0162,Credit Card
+ORD-000013,2025-07-28,Backpack,Accessories,Chennai,South,3,2520,1898.76,CUS-0136,Credit Card
+ORD-000014,2025-05-27,Office Chair,Furniture,Bhopal,Central,10,9098,6131.73,CUS-0205,Debit Card
+ORD-000015,2023-04-07,Office Chair,Furniture,Lucknow,North,2,8674,5755.27,CUS-0079,Credit Card
+ORD-000016,2025-02-20,Backpack,Accessories,Bengaluru,South,10,3342,1886.93,CUS-0240,Net Banking
+ORD-000017,2023-08-23,Study Desk,Furniture,Hyderabad,South,9,6188,4371.61,CUS-0137,Debit Card
+ORD-000018,2023-01-07,Bluetooth Speaker,Electronics,Pune,West,5,2980,1747.4,CUS-0257,Credit Card
+ORD-000019,2025-11-05,Running Shoes,Clothing,Jaipur,North,10,4244,3155.77,CUS-0102,Credit Card
+ORD-000020,2025-12-22,Water Bottle,Home & Kitchen,Lucknow,North,1,802,616.98,CUS-0307,Debit Card
+ORD-000021,2024-09-21,Cotton T-Shirt,Clothing,Delhi,North,4,514,392.54,CUS-0030,Credit Card
+ORD-000022,2023-05-22,Notebook Pack,Stationery,Jaipur,North,9,193,138.64,CUS-0065,Credit Card
+ORD-000023,2025-12-16,Backpack,Accessories,Chennai,South,10,3151,1852.72,CUS-0217,Credit Card
+ORD-000024,2025-03-28,Running Shoes,Clothing,Bhopal,Central,6,3447,2461.08,CUS-0225,Net Banking
+ORD-000025,2024-11-23,Cotton T-Shirt,Clothing,Jaipur,North,1,653,392.9,CUS-0302,Net Banking
+ORD-000026,2023-05-01,Office Chair,Furniture,Kolkata,East,4,6304,3477.63,CUS-0035,UPI
+ORD-000027,2025-09-21,Water Bottle,Home & Kitchen,Jaipur,North,4,776,469.28,CUS-0277,Credit Card
+ORD-000028,2025-08-26,Desk Lamp,Home & Kitchen,Kolkata,East,7,1880,1238.38,CUS-0098,UPI
+ORD-000029,2025-04-21,Bluetooth Speaker,Electronics,Bhubaneswar,East,8,2965,1872.36,CUS-0028,UPI
+ORD-000030,2023-08-12,Wireless Mouse,Electronics,Bengaluru,South,4,1245,781.91,CUS-0099,Credit Card
+ORD-000031,2024-07-24,Running Shoes,Clothing,Chennai,South,8,2948,1907.45,CUS-0128,UPI
+ORD-000032,2023-01-31,Cotton T-Shirt,Clothing,Hyderabad,South,,500,280.82,CUS-0122,Credit Card
+ORD-000033,2025-04-01,Cookware Set,Home & Kitchen,Chennai,South,1,5743,3440.99,CUS-0085,Cash
+ORD-000034,2025-07-20,Wireless Mouse,Electronics,Bengaluru,South,5,771,588.35,CUS-0217,Net Banking
+ORD-000035,2024-08-30,Backpack,Accessories,Bhopal,Central,4,2893,1694.15,CUS-0030,Net Banking
+ORD-000036,2023-04-28,Desk Lamp,Home & Kitchen,Hyderabad,South,1,824,594.96,CUS-0300,Cash
+ORD-000037,2025-11-06,Running Shoes,Clothing,Hyderabad,South,2,3089,1739.36,CUS-0096,UPI
+ORD-000038,2025-04-06,Notebook Pack,Stationery,Jaipur,North,2,495,370.37,CUS-0292,Credit Card
+ORD-000039,2025-05-08,Notebook Pack,Stationery,Kolkata,East,10,170,117.72,CUS-0290,Net Banking
+ORD-000040,2024-10-05,Water Bottle,Home & Kitchen,Pune,West,4,459,323.15,CUS-0136,Cash
+ORD-000041,2024-10-09,USB-C Charger,Electronics,Bhubaneswar,East,2,1721,1065.3,CUS-0005,Cash
+ORD-000042,2024-03-12,Notebook Pack,Stationery,Kolkata,East,9,201,113.94,CUS-0136,Credit Card
+ORD-000043,2023-11-20,Water Bottle,Home & Kitchen,Jaipur,North,8,500,317.5,CUS-0279,Debit Card
+ORD-000044,2024-09-05,Notebook Pack,Stationery,Bhubaneswar,East,2,420,231.76,CUS-0069,Debit Card
+ORD-000045,2024-07-11,Bluetooth Speaker,Electronics,Jaipur,North,5,4240,2871.5,CUS-0310,Credit Card
+ORD-000046,2024-06-24,Desk Lamp,Home & Kitchen,Ahmedabad,West,9,1116,790.27,CUS-0251,Debit Card
+ORD-000047,2024-07-20,Wireless Mouse,Electronics,Jaipur,North,1,1149,743.89,CUS-0002,Debit Card
+ORD-000048,2025-06-23,USB-C Charger,Electronics,Bhubaneswar,East,9,936,549.59,CUS-0219,Net Banking
+ORD-000049,2023-11-02,Wireless Mouse,Electronics,Jaipur,North,9,577,442.77,CUS-0019,Debit Card
+ORD-000050,2023-03-27,Notebook Pack,Stationery,Hyderabad,South,5,225,145.99,CUS-0187,UPI
+ORD-000051,2024-12-25,Water Bottle,Home & Kitchen,Mumbai,West,9,505,355.21,CUS-0209,Net Banking
+ORD-000052,2023-12-29,Desk Lamp,Home & Kitchen,Lucknow,North,7,1184,886.65,CUS-0013,Credit Card
+ORD-000053,2024-05-23,Desk Lamp,Home & Kitchen,Ahmedabad,West,5,2302,1758.93,CUS-0082,UPI
+ORD-000054,2025-07-31,Cookware Set,Home & Kitchen,Delhi,North,6,5655,3399.56,CUS-0157,Credit Card
+ORD-000055,2024-11-03,Office Chair,Furniture,Delhi,North,5,9906,5888.32,CUS-0036,Debit Card
+ORD-000056,2024-11-09,Water Bottle,Home & Kitchen,Bhubaneswar,East,1,771,494.92,CUS-0060,Debit Card
+ORD-000057,2025-06-08,USB-C Charger,Electronics,Kolkata,East,6,943,526.95,CUS-0161,Cash
+ORD-000058,2024-01-25,Notebook Pack,Stationery,Hyderabad,South,5,209,133.47,CUS-0023,Cash
+ORD-000059,2024-02-08,Wireless Mouse,Electronics,Hyderabad,South,6,1447,1064.26,CUS-0221,UPI
+ORD-000060,2023-09-13,Backpack,Accessories,Ahmedabad,West,5,3452,2147.84,CUS-0260,Debit Card
+ORD-000061,2024-08-28,Backpack,Accessories,Bengaluru,South,9,2236,1436.75,CUS-0066,Credit Card
+ORD-000062,2023-12-23,Cookware Set,Home & Kitchen,Bhubaneswar,East,10,4905,3461.87,CUS-0292,Debit Card
+ORD-000063,2024-03-06,Cookware Set,Home & Kitchen,Hyderabad,South,7,1803,1117.66,CUS-0297,Net Banking
+ORD-000064,2024-03-13,Backpack,Accessories,Ahmedabad,West,9,2804,1827.12,CUS-0243,Credit Card
+ORD-000065,2024-11-17,Backpack,Accessories,Jaipur,North,2,2062,1378.56,CUS-0121,Debit Card
+ORD-000066,2024-05-16,Office Chair,Furniture,Mumbai,West,8,5707,3170.91,CUS-0313,UPI
+ORD-000067,2025-02-25,Cotton T-Shirt,Clothing,Bengaluru,South,8,1044,712.43,CUS-0205,Credit Card
+ORD-000068,2023-08-07,USB-C Charger,Electronics,Bhubaneswar,East,7,411,310.43,CUS-0113,Credit Card
+ORD-000069,2024-05-25,Desk Lamp,Home & Kitchen,Hyderabad,South,2,1651,927.12,CUS-0234,Credit Card
+ORD-000070,2024-10-11,Cotton T-Shirt,Clothing,Bhubaneswar,East,8,943,732.91,CUS-0314,Net Banking
+ORD-000071,2025-08-30,Cookware Set,Home & Kitchen,Hyderabad,South,8,5452,4123.66,CUS-0133,Credit Card
+ORD-000072,2024-05-04,Backpack,Accessories,Pune,West,5,3035,2007.52,CUS-0226,UPI
+ORD-000073,2024-10-16,Desk Lamp,Home & Kitchen,Pune,West,9,1180,722.74,CUS-0042,Credit Card
+ORD-000074,2024-03-14,USB-C Charger,Electronics,Mumbai,West,2,1184,840.18,CUS-0213,Cash
+ORD-000075,2024-02-28,Water Bottle,Home & Kitchen,Hyderabad,South,7,727,469.37,CUS-0200,Net Banking
+ORD-000076,2025-02-18,Desk Lamp,Home & Kitchen,Delhi,North,8,2454,1846.76,CUS-0004,Debit Card
+ORD-000077,2024-03-27,Study Desk,Furniture,Bengaluru,South,8,12865,8668.32,CUS-0113,Debit Card
+ORD-000078,2025-04-08,Cookware Set,Home & Kitchen,Chennai,South,3,2037,1302.53,CUS-0240,Credit Card
+ORD-000079,2023-02-25,Notebook Pack,Stationery,Hyderabad,South,2,163,123.65,CUS-0330,Cash
+ORD-000080,2025-02-15,USB-C Charger,Electronics,Chennai,South,6,772,433.53,CUS-0109,Cash
+ORD-000081,2025-05-13,Water Bottle,Home & Kitchen,Ahmedabad,West,5,638,391.73,CUS-0042,Cash
+ORD-000082,2024-12-17,Wireless Mouse,Electronics,Bhopal,Central,4,1052,591.2,CUS-0333,UPI
+ORD-000083,2024-02-13,Backpack,Accessories,Delhi,North,1,1027,789.16,CUS-0319,Credit Card
+ORD-000084,2024-03-22,Office Chair,Furniture,Lucknow,North,8,8379,5898.61,CUS-0132,Debit Card
+ORD-000085,2023-08-23,USB-C Charger,Electronics,Kolkata,East,3,1643,1267.84,CUS-0160,UPI
+ORD-000086,2025-02-07,Notebook Pack,Stationery,Delhi,North,7,309,210.87,CUS-0102,UPI
+ORD-000087,2023-07-28,Notebook Pack,Stationery,Bhopal,Central,5,575,399.2,CUS-0308,UPI
+ORD-000088,2025-01-28,Notebook Pack,Stationery,Delhi,North,2,327,219.92,CUS-0260,Debit Card
+ORD-000089,2025-06-06,Wireless Mouse,Electronics,Bengaluru,South,6,1342,889.41,CUS-0326,Cash
+ORD-000090,2025-12-04,Desk Lamp,Home & Kitchen,Lucknow,North,5,1591,939.5,CUS-0316,Net Banking
+ORD-000091,2024-07-03,Cotton T-Shirt,Clothing,Chennai,South,6,846,625.97,CUS-0126,UPI
+ORD-000092,2025-02-15,Study Desk,Furniture,Chennai,South,6,9995,7222.48,CUS-0015,Cash
+ORD-000093,2024-06-13,Water Bottle,Home & Kitchen,Lucknow,North,6,749,448.49,CUS-0144,Net Banking
+ORD-000094,2024-01-27,Desk Lamp,Home & Kitchen,Pune,West,2,1838,1015.19,CUS-0124,Cash
+ORD-000095,2025-09-02,Cotton T-Shirt,Clothing,Hyderabad,South,8,1176,711.8,CUS-0230,UPI
+ORD-000096,2024-05-13,Bluetooth Speaker,Electronics,Pune,West,5,2107,1354.83,CUS-0340,Net Banking
+ORD-000097,2025-05-21,Water Bottle,Home & Kitchen,Chennai,South,9,816,548.44,CUS-0170,Debit Card
+ORD-000098,2024-04-17,Desk Lamp,Home & Kitchen,Chennai,South,2,1254,778.14,CUS-0099,Debit Card
+ORD-000099,2024-01-15,Bluetooth Speaker,Electronics,Bhopal,Central,4,3394,2608.97,CUS-0111,Cash
+ORD-000100,2025-12-10,Study Desk,Furniture,Bhopal,Central,10,15659,12129.77,CUS-0145,UPI
+ORD-000101,2024-09-11,Office Chair,Furniture,Pune,West,1,6363,4027.8,CUS-0274,Credit Card
+ORD-000102,2023-09-16,Study Desk,Furniture,Delhi,North,8,6893,4668.44,CUS-0053,UPI
+ORD-000103,2024-11-28,Notebook Pack,Stationery,Pune,West,3,390,257.44,CUS-0027,Debit Card
+ORD-000104,2023-06-01,Cotton T-Shirt,Clothing,Jaipur,North,10,466,299.25,CUS-0323,UPI
+ORD-000105,2023-06-24,USB-C Charger,Electronics,Lucknow,North,4,1552,1192.4,CUS-0061,Net Banking
+ORD-000106,2025-02-18,Cookware Set,Home & Kitchen,Kolkata,East,8,3648,2657.24,CUS-0227,Debit Card
+ORD-000107,2023-05-04,Notebook Pack,Stationery,Bengaluru,South,10,306,208.32,CUS-0051,Credit Card
+ORD-000108,2023-11-18,Backpack,Accessories,Mumbai,West,4,1983,1391.86,CUS-0089,Net Banking
+ORD-000109,2025-08-20,Bluetooth Speaker,Electronics,Lucknow,North,5,1210,779.19,CUS-0017,Credit Card
+ORD-000110,2025-07-18,Study Desk,Furniture,Bhopal,Central,2,10632,7566.66,CUS-0120,Debit Card
+ORD-000111,2024-04-05,Backpack,Accessories,Kolkata,East,3,1710,1107.71,CUS-0137,Credit Card
+ORD-000112,2024-08-14,Bluetooth Speaker,Electronics,Delhi,North,8,1879,1376.0,CUS-0064,Cash
+ORD-000113,2024-07-11,Desk Lamp,Home & Kitchen,Pune,West,9,2133,1370.62,CUS-0277,Cash
+ORD-000114,2025-06-03,Cotton T-Shirt,Clothing,Jaipur,North,6,1012,565.88,CUS-0310,Debit Card
+ORD-000115,2023-02-12,Wireless Mouse,Electronics,Jaipur,North,5,734,566.09,CUS-0296,UPI
+ORD-000116,2024-07-23,USB-C Charger,Electronics,Chennai,South,3,1462,1023.18,CUS-0300,Cash
+ORD-000117,2025-04-16,Backpack,Accessories,Chennai,South,6,1273,837.76,CUS-0165,UPI
+ORD-000118,2024-08-13,USB-C Charger,Electronics,Ahmedabad,West,7,1243,881.96,CUS-0282,UPI
+ORD-000119,2023-08-26,Cotton T-Shirt,Clothing,Jaipur,North,7,722,439.01,CUS-0264,UPI
+ORD-000120,2024-01-20,Backpack,Accessories,Hyderabad,South,9,2792,1800.97,CUS-0186,Net Banking
+ORD-000121,2024-02-21,Cotton T-Shirt,Clothing,Bhubaneswar,East,5,852,617.53,CUS-0282,Credit Card
+ORD-000122,2023-03-01,Study Desk,Furniture,Chennai,South,10,17440,11536.28,CUS-0123,Credit Card
+ORD-000123,2023-07-10,Study Desk,Furniture,Hyderabad,South,4,6224,4213.76,CUS-0059,Cash
+ORD-000124,2024-08-20,Bluetooth Speaker,Electronics,Bhubaneswar,East,9,1830,1216.27,CUS-0140,Cash
+ORD-000125,2023-10-24,Cotton T-Shirt,Clothing,Chennai,South,7,649,425.13,CUS-0098,Net Banking
+ORD-000126,2024-07-19,Running Shoes,Clothing,Bhopal,Central,7,2918,2184.78,CUS-0175,Net Banking
+ORD-000127,2025-09-29,Study Desk,Furniture,Delhi,North,3,10634,7624.49,CUS-0229,Net Banking
+ORD-000128,2025-02-11,Cotton T-Shirt,Clothing,Ahmedabad,West,8,740,500.94,CUS-0165,Credit Card
+ORD-000129,2025-04-21,Desk Lamp,Home & Kitchen,Mumbai,West,1,1871,1193.85,CUS-0163,Cash
+ORD-000130,2023-11-08,Desk Lamp,Home & Kitchen,Bengaluru,South,8,1490,1158.23,CUS-0019,Credit Card
+ORD-000131,2025-06-20,Running Shoes,Clothing,Kolkata,East,2,4519,3389.39,CUS-0270,Cash
+ORD-000132,2023-11-13,Wireless Mouse,Electronics,Bhopal,Central,2,647,416.86,CUS-0241,Debit Card
+ORD-000133,2024-11-03,Water Bottle,Home & Kitchen,Kolkata,East,9,657,459.55,CUS-0195,Debit Card
+ORD-000134,2023-03-15,Backpack,Accessories,Bhopal,Central,10,2898,2175.38,CUS-0036,Credit Card
+ORD-000135,2023-07-05,Backpack,Accessories,Bhubaneswar,East,7,2077,1618.83,CUS-0051,UPI
+ORD-000136,2023-03-01,Cotton T-Shirt,Clothing,Lucknow,North,1,1110,686.95,CUS-0167,UPI
+ORD-000137,2024-05-15,Study Desk,Furniture,Ahmedabad,West,9,12141,7880.21,CUS-0211,Net Banking
+ORD-000138,2025-02-22,Backpack,Accessories,Lucknow,North,10,1596,942.06,CUS-0350,Credit Card
+ORD-000139,2024-06-04,Cotton T-Shirt,Clothing,Kolkata,East,8,546,329.46,CUS-0131,UPI
+ORD-000140,2023-06-01,Cotton T-Shirt,Clothing,,West,8,1093,738.56,CUS-0177,Net Banking
+ORD-000141,2025-07-24,Study Desk,Furniture,Bhubaneswar,East,5,12951,9179.31,CUS-0102,Cash
+ORD-000142,2025-01-05,Cotton T-Shirt,Clothing,Jaipur,North,10,642,409.41,CUS-0152,Debit Card
+ORD-000143,2023-04-11,Wireless Mouse,Electronics,Bhubaneswar,East,10,905,554.88,CUS-0255,Debit Card
+ORD-000144,2024-01-25,Office Chair,Furniture,Kolkata,East,10,11069,6984.91,CUS-0129,Credit Card
+ORD-000145,2024-09-24,Backpack,Accessories,Jaipur,North,8,3470,2424.34,CUS-0018,Net Banking
+ORD-000146,2024-08-27,Water Bottle,Home & Kitchen,Bhopal,Central,6,384,219.16,CUS-0213,Credit Card
+ORD-000147,2025-01-19,Office Chair,Furniture,Lucknow,North,9,10943,7376.28,CUS-0257,Debit Card
+ORD-000148,2024-08-27,USB-C Charger,Electronics,Pune,West,6,1386,1070.68,CUS-0059,Cash
+ORD-000149,2025-03-24,Bluetooth Speaker,Electronics,Lucknow,North,9,4289,3312.37,CUS-0188,UPI
+ORD-000150,2025-07-20,Cookware Set,Home & Kitchen,Delhi,North,6,3966,2670.75,CUS-0345,Debit Card
+ORD-000151,2025-01-30,Notebook Pack,Stationery,Bengaluru,South,2,571,397.91,CUS-0346,Credit Card
+ORD-000152,2024-11-02,Cotton T-Shirt,Clothing,Delhi,North,10,1034,778.99,CUS-0114,UPI
+ORD-000153,2023-08-27,Backpack,Accessories,Chennai,South,3,2137,1494.46,CUS-0024,UPI
+ORD-000154,2023-10-05,Study Desk,Furniture,Chennai,South,7,7902,4522.74,CUS-0233,Debit Card
+ORD-000155,2023-11-13,Backpack,Accessories,Bhopal,Central,7,3112,2011.59,CUS-0336,UPI
+ORD-000156,2024-07-26,Cotton T-Shirt,Clothing,Kolkata,East,1,817,625.81,CUS-0190,Credit Card
+ORD-000157,2023-07-23,Cotton T-Shirt,Clothing,Chennai,South,6,641,478.67,CUS-0279,Debit Card
+ORD-000158,2023-09-08,Wireless Mouse,Electronics,Bengaluru,South,8,782,464.24,CUS-0047,Credit Card
+ORD-000159,2023-04-14,Backpack,Accessories,Bhubaneswar,East,6,3345,2586.86,CUS-0125,Credit Card
+ORD-000160,2024-02-29,Notebook Pack,Stationery,Mumbai,West,10,185,137.06,CUS-0111,Credit Card
+ORD-000161,2023-10-24,Water Bottle,Home & Kitchen,Lucknow,North,,860,473.56,CUS-0277,Debit Card
+ORD-000162,2023-09-27,USB-C Charger,Electronics,Jaipur,North,1,1753,1313.49,CUS-0184,Credit Card
+ORD-000163,2023-04-18,Notebook Pack,Stationery,Ahmedabad,West,3,158,93.23,CUS-0216,Net Banking
+ORD-000164,2025-01-11,Bluetooth Speaker,Electronics,Bhopal,Central,9,1460,962.92,CUS-0304,UPI
+ORD-000165,2023-03-30,Cotton T-Shirt,Clothing,Hyderabad,South,9,626,480.42,CUS-0155,Cash
+ORD-000166,2025-04-02,Backpack,Accessories,Delhi,North,7,1149,895.85,CUS-0056,Cash
+ORD-000167,2024-10-21,Desk Lamp,Home & Kitchen,Chennai,South,10,850,643.31,CUS-0076,UPI
+ORD-000168,2024-10-27,USB-C Charger,Electronics,Pune,West,7,1678,1167.23,CUS-0306,Net Banking
+ORD-000169,2023-07-23,Study Desk,Furniture,Chennai,South,2,14282,9843.84,CUS-0336,Net Banking
+ORD-000170,2024-04-12,Desk Lamp,Home & Kitchen,Mumbai,West,7,1580,1033.1,CUS-0174,Cash
+ORD-000171,2024-10-02,Cookware Set,Home & Kitchen,Bengaluru,South,5,2578,1603.22,CUS-0192,Credit Card
+ORD-000172,2023-06-24,Backpack,Accessories,Chennai,South,2,1174,670.33,CUS-0222,UPI
+ORD-000173,2023-05-03,Desk Lamp,Home & Kitchen,Bhopal,Central,10,1463,1077.8,CUS-0288,Net Banking
+ORD-000174,2025-05-16,Water Bottle,Home & Kitchen,Bhubaneswar,East,1,375,241.68,CUS-0148,Net Banking
+ORD-000175,2024-03-11,Study Desk,Furniture,Ahmedabad,West,3,7697,5256.44,CUS-0337,Cash
+ORD-000176,2025-01-22,Office Chair,Furniture,Jaipur,North,2,7368,5485.0,CUS-0143,Net Banking
+ORD-000177,2023-02-23,Office Chair,Furniture,Bengaluru,South,10,11423,7756.47,CUS-0337,Debit Card
+ORD-000178,2024-09-24,Wireless Mouse,Electronics,Lucknow,North,6,779,554.35,CUS-0180,UPI
+ORD-000179,2023-05-23,USB-C Charger,Electronics,Lucknow,North,3,1559,1093.15,CUS-0325,UPI
+ORD-000180,2025-05-09,Bluetooth Speaker,Electronics,Bhopal,Central,8,3372,2021.45,CUS-0175,Credit Card
+ORD-000181,2023-06-23,Water Bottle,Home & Kitchen,Pune,West,1,582,424.09,CUS-0080,Credit Card
+ORD-000182,2025-06-26,Notebook Pack,Stationery,Delhi,North,7,495,281.54,CUS-0249,Net Banking
+ORD-000183,2025-11-15,Cotton T-Shirt,Clothing,Bengaluru,South,2,679,407.12,CUS-0177,Cash
+ORD-000184,2025-09-23,Bluetooth Speaker,Electronics,Pune,West,9,3977,2807.97,CUS-0342,Debit Card
+ORD-000185,2023-04-23,Wireless Mouse,Electronics,Mumbai,West,1,904,701.89,CUS-0105,Debit Card
+ORD-000186,2024-11-02,Office Chair,Furniture,Lucknow,North,2,10760,6550.36,CUS-0004,Cash
+ORD-000187,2025-12-26,Desk Lamp,Home & Kitchen,Bengaluru,South,4,1059,613.92,CUS-0257,Net Banking
+ORD-000188,2023-03-28,Backpack,Accessories,Ahmedabad,West,7,1195,766.39,CUS-0010,Cash
+ORD-000189,2025-04-08,Bluetooth Speaker,Electronics,Ahmedabad,West,7,3558,2308.2,CUS-0149,UPI
+ORD-000190,2025-07-31,Cookware Set,Home & Kitchen,Delhi,North,6,4460,2629.31,CUS-0046,Cash
+ORD-000191,2025-12-09,Bluetooth Speaker,Electronics,Mumbai,West,2,2984,2045.35,CUS-0203,Debit Card
+ORD-000192,2023-12-11,Desk Lamp,Home & Kitchen,Ahmedabad,West,2,1153,722.48,CUS-0262,UPI
+ORD-000193,2024-12-16,Running Shoes,Clothing,Hyderabad,South,6,3388,2569.33,CUS-0331,Credit Card
+ORD-000194,2023-12-22,Office Chair,Furniture,Jaipur,North,10,5699,3469.97,CUS-0079,UPI
+ORD-000195,2025-07-08,USB-C Charger,Electronics,Bhubaneswar,East,10,1411,926.62,CUS-0330,Net Banking
+ORD-000196,2023-05-20,Water Bottle,Home & Kitchen,Bhubaneswar,East,8,573,335.04,CUS-0227,Debit Card
+ORD-000197,2023-06-01,Study Desk,Furniture,Kolkata,East,5,6920,4366.15,CUS-0237,Cash
+ORD-000198,2023-06-07,Wireless Mouse,Electronics,Delhi,North,2,877,650.11,CUS-0315,Net Banking
+ORD-000199,2023-03-26,Running Shoes,Clothing,Bengaluru,South,8,5590,3820.63,CUS-0293,Credit Card
+ORD-000200,2023-05-07,Water Bottle,Home & Kitchen,Kolkata,East,8,737,490.34,CUS-0053,Debit Card
+ORD-000201,2023-03-22,Desk Lamp,Home & Kitchen,Jaipur,North,4,1733,1210.69,CUS-0225,Cash
+ORD-000202,2024-08-02,Running Shoes,Clothing,Hyderabad,South,7,3100,1964.46,CUS-0210,Debit Card
+ORD-000203,2024-11-16,Backpack,Accessories,Kolkata,East,2,1114,814.92,CUS-0169,UPI
+ORD-000204,2023-11-04,Running Shoes,Clothing,Bhubaneswar,East,6,4966,3055.85,CUS-0042,Net Banking
+ORD-000205,2025-03-13,Backpack,Accessories,Lucknow,North,3,2332,1449.0,CUS-0305,UPI
+ORD-000206,2024-11-03,Study Desk,Furniture,Hyderabad,South,3,12171,8495.4,CUS-0344,Net Banking
+ORD-000207,2025-01-11,Bluetooth Speaker,Electronics,Bhubaneswar,East,1,3946,2554.58,CUS-0186,Debit Card
+ORD-000208,2025-09-22,USB-C Charger,Electronics,Mumbai,West,4,1099,843.99,CUS-0116,Credit Card
+ORD-000209,2023-07-27,USB-C Charger,Electronics,Jaipur,North,9,1005,747.94,CUS-0277,Net Banking
+ORD-000210,2023-09-26,Wireless Mouse,Electronics,Bhubaneswar,East,10,844,634.33,CUS-0193,Credit Card
+ORD-000211,2023-12-06,USB-C Charger,Electronics,Lucknow,North,8,1679,1235.88,CUS-0023,Cash
+ORD-000212,2024-08-06,Water Bottle,Home & Kitchen,Bhubaneswar,East,8,493,381.09,CUS-0120,Net Banking
+ORD-000213,2024-02-02,Office Chair,Furniture,Pune,West,6,11124,8125.03,CUS-0348,Net Banking
+ORD-000214,2025-02-21,Cotton T-Shirt,Clothing,Chennai,South,9,1187,729.78,CUS-0271,Cash
+ORD-000215,2024-05-27,USB-C Charger,Electronics,Mumbai,West,1,1638,953.04,CUS-0329,Cash
+ORD-000216,2025-11-22,Water Bottle,Home & Kitchen,Hyderabad,South,2,355,253.34,CUS-0146,UPI
+ORD-000217,2023-10-29,USB-C Charger,Electronics,Pune,West,7,1320,1000.85,CUS-0047,Credit Card
+ORD-000218,2025-03-22,Cotton T-Shirt,Clothing,Ahmedabad,West,9,427,275.6,CUS-0192,Credit Card
+ORD-000219,2024-10-14,Cookware Set,Home & Kitchen,Jaipur,North,2,4871,2930.61,CUS-0333,Debit Card
+ORD-000220,2025-08-25,USB-C Charger,Electronics,Lucknow,North,3,478,294.44,CUS-0241,Cash
+ORD-000221,2024-03-17,Notebook Pack,Stationery,Delhi,North,3,190,105.33,CUS-0281,Net Banking
+ORD-000222,2024-05-01,Running Shoes,Clothing,Bengaluru,South,5,2710,1974.29,CUS-0063,UPI
+ORD-000223,2025-07-25,Office Chair,Furniture,Bengaluru,South,2,9734,7131.1,CUS-0057,Cash
+ORD-000224,2024-05-10,Notebook Pack,Stationery,Hyderabad,South,3,158,109.87,CUS-0150,Cash
+ORD-000225,2025-05-03,Wireless Mouse,Electronics,Kolkata,East,3,861,521.19,CUS-0341,UPI
+ORD-000226,2025-11-05,Running Shoes,Clothing,,West,9,2354,1810.89,CUS-0284,UPI
+ORD-000227,2025-02-03,Cookware Set,Home & Kitchen,Chennai,South,5,2156,1501.02,CUS-0009,Debit Card
+ORD-000228,2023-08-01,Bluetooth Speaker,Electronics,Ahmedabad,West,10,2187,1571.53,CUS-0171,Credit Card
+ORD-000229,2023-12-25,Wireless Mouse,Electronics,Ahmedabad,West,8,1059,664.91,CUS-0246,Credit Card
+ORD-000230,2024-02-17,USB-C Charger,Electronics,Jaipur,North,1,1337,746.72,CUS-0103,UPI
+ORD-000231,2025-08-27,Water Bottle,Home & Kitchen,Pune,West,5,777,498.52,CUS-0019,Credit Card
+ORD-000232,2024-11-10,Study Desk,Furniture,Ahmedabad,West,5,6783,5081.37,CUS-0064,Debit Card
+ORD-000233,2025-03-02,Cookware Set,Home & Kitchen,Bengaluru,South,6,5402,4082.65,CUS-0096,Cash
+ORD-000234,2025-11-29,Desk Lamp,Home & Kitchen,Chennai,South,5,1452,1107.28,CUS-0043,Cash
+ORD-000235,2024-01-05,Bluetooth Speaker,Electronics,Bengaluru,South,9,3667,2856.13,CUS-0151,Debit Card
+ORD-000236,2024-09-19,Bluetooth Speaker,Electronics,Jaipur,North,8,2543,1785.22,CUS-0309,Cash
+ORD-000237,2023-03-28,USB-C Charger,Electronics,Bhopal,Central,6,1309,825.79,CUS-0315,Cash
+ORD-000238,2025-04-11,Study Desk,Furniture,Bhubaneswar,East,6,6939,3936.21,CUS-0263,Credit Card
+ORD-000239,2025-06-16,Wireless Mouse,Electronics,Lucknow,North,1,1369,944.26,CUS-0065,UPI
+ORD-000240,2023-03-08,Office Chair,Furniture,Bhubaneswar,East,10,7500,4749.71,CUS-0079,Cash
+ORD-000241,2023-10-09,Water Bottle,Home & Kitchen,Ahmedabad,West,9,704,510.76,CUS-0188,Cash
+ORD-000242,2023-08-21,Water Bottle,Home & Kitchen,Bhubaneswar,East,1,535,324.96,CUS-0096,Cash
+ORD-000243,2024-06-17,Running Shoes,Clothing,Bengaluru,South,8,6401,3693.92,CUS-0110,Net Banking
+ORD-000244,2023-10-05,Study Desk,Furniture,Bhopal,Central,2,14047,8372.59,CUS-0232,Credit Card
+ORD-000245,2024-10-16,Desk Lamp,Home & Kitchen,Chennai,South,6,879,647.31,CUS-0034,Net Banking
+ORD-000246,2023-12-23,Running Shoes,Clothing,Pune,West,6,4257,3174.93,CUS-0261,Credit Card
+ORD-000247,2025-10-08,Bluetooth Speaker,Electronics,Mumbai,West,1,4444,2586.15,CUS-0185,Net Banking
+ORD-000248,2023-09-23,Notebook Pack,Stationery,Ahmedabad,West,10,389,285.85,CUS-0045,UPI
+ORD-000249,2025-12-12,Study Desk,Furniture,Bengaluru,South,7,17746,12694.42,CUS-0210,Net Banking
+ORD-000250,2025-07-10,Bluetooth Speaker,Electronics,Lucknow,North,8,2498,1742.95,CUS-0349,Net Banking
+ORD-000251,2024-01-08,Water Bottle,Home & Kitchen,Lucknow,North,3,814,567.48,CUS-0222,Net Banking
+ORD-000252,2023-12-04,Wireless Mouse,Electronics,Jaipur,North,3,1030,602.75,CUS-0166,Credit Card
+ORD-000253,2024-05-28,Water Bottle,Home & Kitchen,Hyderabad,South,4,540,402.06,CUS-0326,Net Banking
+ORD-000254,2025-12-28,Study Desk,Furniture,Lucknow,North,2,16240,10063.11,CUS-0258,Credit Card
+ORD-000255,2024-11-22,Notebook Pack,Stationery,Kolkata,East,10,228,134.38,CUS-0022,UPI
+ORD-000256,2024-06-26,Bluetooth Speaker,Electronics,Delhi,North,4,3827,2783.51,CUS-0293,Cash
+ORD-000257,2024-08-16,Notebook Pack,Stationery,Bhubaneswar,East,5,165,109.65,CUS-0248,Credit Card
+ORD-000258,2023-05-03,Backpack,Accessories,Bengaluru,South,3,2118,1385.84,CUS-0226,Cash
+ORD-000259,2023-10-22,Cotton T-Shirt,Clothing,Chennai,South,6,608,381.97,CUS-0164,Debit Card
+ORD-000260,2023-08-06,Cookware Set,Home & Kitchen,Lucknow,North,6,4835,3231.93,CUS-0124,Cash
+ORD-000261,2023-07-18,Bluetooth Speaker,Electronics,Pune,West,1,3041,1845.95,CUS-0149,Cash
+ORD-000262,2023-11-24,Notebook Pack,Stationery,Bengaluru,South,6,277,213.68,CUS-0296,Debit Card
+ORD-000263,2025-08-14,Office Chair,Furniture,Lucknow,North,8,8581,6685.23,CUS-0158,Cash
+ORD-000264,2025-07-25,Wireless Mouse,Electronics,Jaipur,North,4,1467,939.53,CUS-0111,Net Banking
+ORD-000265,2025-08-21,Water Bottle,Home & Kitchen,Delhi,North,5,301,185.03,CUS-0275,UPI
+ORD-000266,2025-01-19,Bluetooth Speaker,Electronics,Bengaluru,South,7,1748,1316.18,CUS-0188,UPI
+ORD-000267,2024-08-14,Cookware Set,Home & Kitchen,Delhi,North,2,3394,2149.69,CUS-0198,Net Banking
+ORD-000268,2023-09-01,Cotton T-Shirt,Clothing,Hyderabad,South,3,686,507.52,CUS-0050,Cash
+ORD-000269,2023-10-23,Water Bottle,Home & Kitchen,Ahmedabad,West,4,821,628.85,CUS-0309,Net Banking
+ORD-000270,2023-10-08,Cookware Set,Home & Kitchen,Hyderabad,South,6,2129,1193.13,CUS-0243,Net Banking
+ORD-000271,2023-10-14,Cotton T-Shirt,Clothing,Lucknow,North,6,1020,770.53,CUS-0314,Debit Card
+ORD-000272,2024-09-04,USB-C Charger,Electronics,Bengaluru,South,10,1662,1196.71,CUS-0173,Net Banking
+ORD-000273,2024-09-05,Running Shoes,Clothing,Hyderabad,South,8,5812,4144.02,CUS-0009,Debit Card
+ORD-000274,2024-09-22,Water Bottle,Home & Kitchen,Bhubaneswar,East,1,362,280.69,CUS-0306,Cash
+ORD-000275,2023-04-16,Study Desk,Furniture,Bhubaneswar,East,10,15477,10568.56,CUS-0246,Credit Card
+ORD-000276,2024-05-11,Running Shoes,Clothing,Bhubaneswar,East,1,4914,2869.72,CUS-0294,UPI
+ORD-000277,2023-11-07,Office Chair,Furniture,Delhi,North,7,8112,5046.87,CUS-0105,Cash
+ORD-000278,2023-05-08,Running Shoes,Clothing,Kolkata,East,3,5663,4251.49,CUS-0266,Credit Card
+ORD-000279,2024-10-04,Running Shoes,Clothing,Ahmedabad,West,3,5718,3835.98,CUS-0236,Net Banking
+ORD-000280,2024-06-25,Water Bottle,Home & Kitchen,Hyderabad,South,10,612,431.74,CUS-0248,Credit Card
+ORD-000281,2024-09-01,Office Chair,Furniture,Pune,West,5,9071,5611.82,CUS-0107,Cash
+ORD-000282,2024-07-14,Water Bottle,Home & Kitchen,Chennai,South,5,607,412.1,CUS-0063,Net Banking
+ORD-000283,2025-03-19,Backpack,Accessories,Hyderabad,South,6,2455,1856.04,CUS-0075,Debit Card
+ORD-000284,2024-12-10,Wireless Mouse,Electronics,Pune,West,8,1478,1055.67,CUS-0336,Debit Card
+ORD-000285,2024-07-09,Desk Lamp,Home & Kitchen,Chennai,South,9,1138,678.79,CUS-0140,Credit Card
+ORD-000286,2024-05-11,Bluetooth Speaker,Electronics,Kolkata,East,1,4234,2900.17,CUS-0343,Net Banking
+ORD-000287,2025-04-26,Office Chair,Furniture,Bhubaneswar,East,6,6407,3601.2,CUS-0242,UPI
+ORD-000288,2023-11-20,Backpack,Accessories,Lucknow,North,7,921,710.86,CUS-0335,Cash
+ORD-000289,2024-08-11,Cotton T-Shirt,Clothing,Bhubaneswar,East,6,604,437.21,CUS-0147,UPI
+ORD-000290,2023-03-18,Bluetooth Speaker,Electronics,Bhubaneswar,East,3,3551,2142.71,CUS-0214,Credit Card
+ORD-000291,2024-08-15,Wireless Mouse,Electronics,Bengaluru,South,1,1306,867.1,CUS-0005,Debit Card
+ORD-000292,2024-11-17,Notebook Pack,Stationery,Kolkata,East,5,204,155.76,CUS-0233,Net Banking
+ORD-000293,2025-08-16,Running Shoes,Clothing,Chennai,South,5,2899,2161.91,CUS-0099,UPI
+ORD-000294,2024-01-17,Water Bottle,Home & Kitchen,Lucknow,North,1,719,502.66,CUS-0173,Debit Card
+ORD-000295,2025-04-10,Notebook Pack,Stationery,Bhubaneswar,East,7,537,319.21,CUS-0264,Debit Card
+ORD-000296,2023-10-15,Bluetooth Speaker,Electronics,Bengaluru,South,8,3941,2254.01,CUS-0166,Credit Card
+ORD-000297,2024-06-30,Wireless Mouse,Electronics,Pune,West,6,892,538.92,CUS-0155,Net Banking
+ORD-000298,2025-01-06,Desk Lamp,Home & Kitchen,Kolkata,East,4,723,441.14,CUS-0032,UPI
+ORD-000299,2025-10-26,Cotton T-Shirt,Clothing,Pune,West,5,563,362.15,CUS-0061,Debit Card
+ORD-000300,2023-10-01,Water Bottle,Home & Kitchen,Kolkata,East,8,476,285.79,CUS-0079,Cash
+ORD-000301,2025-08-22,Desk Lamp,Home & Kitchen,Kolkata,East,9,1465,945.87,CUS-0341,Credit Card
+ORD-000302,2023-06-17,Office Chair,Furniture,Bhubaneswar,East,9,10682,7338.93,CUS-0229,Net Banking
+ORD-000303,2023-08-18,Desk Lamp,Home & Kitchen,Ahmedabad,West,1,859,653.67,CUS-0281,Net Banking
+ORD-000304,2024-11-02,Office Chair,Furniture,Kolkata,East,9,8896,5199.41,CUS-0227,UPI
+ORD-000305,2025-11-11,Backpack,Accessories,Mumbai,West,8,3288,2178.07,CUS-0029,Cash
+ORD-000306,2023-04-29,USB-C Charger,Electronics,Hyderabad,South,9,1250,818.83,CUS-0237,Debit Card
+ORD-000307,2023-01-07,Desk Lamp,Home & Kitchen,Delhi,North,4,1510,918.87,CUS-0297,UPI
+ORD-000308,2023-05-04,Wireless Mouse,Electronics,Bengaluru,South,2,852,605.85,CUS-0242,UPI
+ORD-000309,2025-05-10,Study Desk,Furniture,Bengaluru,South,6,8948,6503.98,CUS-0196,Cash
+ORD-000310,2023-09-30,Cookware Set,Home & Kitchen,Bengaluru,South,6,2457,1737.17,CUS-0061,Credit Card
+ORD-000311,2024-04-01,Running Shoes,Clothing,Bengaluru,South,1,6132,3552.21,CUS-0012,Debit Card
+ORD-000312,2025-12-25,Cotton T-Shirt,Clothing,Bhubaneswar,East,7,1136,767.05,CUS-0118,Credit Card
+ORD-000313,2023-08-20,Cotton T-Shirt,Clothing,Ahmedabad,West,1,558,342.28,CUS-0339,Cash
+ORD-000314,2023-07-26,Notebook Pack,Stationery,Delhi,North,10,273,163.09,CUS-0018,Cash
+ORD-000315,2024-05-16,Notebook Pack,Stationery,Bhubaneswar,East,1,510,382.81,CUS-0206,Cash
+ORD-000316,2023-04-26,Office Chair,Furniture,Hyderabad,South,3,6279,4542.91,CUS-0258,Debit Card
+ORD-000317,2024-10-18,Office Chair,Furniture,Bhopal,Central,4,9219,5746.64,CUS-0155,Credit Card
+ORD-000318,2024-07-17,Backpack,Accessories,Hyderabad,South,1,1805,1164.44,CUS-0286,Net Banking
+ORD-000319,2025-10-12,Desk Lamp,Home & Kitchen,Lucknow,North,1,1982,1399.52,CUS-0177,Cash
+ORD-000320,2024-09-06,Running Shoes,Clothing,Ahmedabad,West,7,5210,3354.72,CUS-0095,Net Banking
+ORD-000321,2023-10-23,Cotton T-Shirt,Clothing,Mumbai,West,8,630,390.08,CUS-0030,Net Banking
+ORD-000322,2024-06-06,Cookware Set,Home & Kitchen,Bengaluru,South,4,2898,1852.8,CUS-0170,UPI
+ORD-000323,2024-01-26,Cotton T-Shirt,Clothing,Ahmedabad,West,1,494,332.56,CUS-0138,Cash
+ORD-000324,2023-05-30,Backpack,Accessories,Kolkata,East,4,3369,1883.59,CUS-0301,Net Banking
+ORD-000325,2024-11-12,Office Chair,Furniture,Chennai,South,5,6211,4658.12,CUS-0008,Credit Card
+ORD-000326,2025-09-07,Office Chair,Furniture,Bhopal,Central,4,5461,3941.65,CUS-0310,Credit Card
+ORD-000327,2025-02-18,Cookware Set,Home & Kitchen,Mumbai,West,8,4434,3229.58,CUS-0274,Debit Card
+ORD-000328,2025-10-15,Study Desk,Furniture,Pune,West,8,11892,7943.24,CUS-0051,Cash
+ORD-000329,2023-04-04,Water Bottle,Home & Kitchen,Mumbai,West,10,629,391.22,CUS-0114,Credit Card
+ORD-000330,2025-05-05,Wireless Mouse,Electronics,Pune,West,5,1066,815.48,CUS-0079,Credit Card
+ORD-000331,2024-05-18,Water Bottle,Home & Kitchen,Mumbai,West,8,638,434.51,CUS-0282,Debit Card
+ORD-000332,2025-10-01,Study Desk,Furniture,Chennai,South,8,17854,12454.77,CUS-0087,Debit Card
+ORD-000333,2023-05-01,USB-C Charger,Electronics,Lucknow,North,9,1519,1006.05,CUS-0018,UPI
+ORD-000334,2024-04-18,Backpack,Accessories,Delhi,North,2,926,597.13,CUS-0078,UPI
+ORD-000335,2025-09-16,Office Chair,Furniture,Hyderabad,South,8,8235,5236.11,CUS-0009,UPI
+ORD-000336,2025-12-20,Running Shoes,Clothing,Hyderabad,South,5,5169,2857.04,CUS-0275,Debit Card
+ORD-000337,2025-05-31,Wireless Mouse,Electronics,Hyderabad,South,3,1332,946.4,CUS-0055,UPI
+ORD-000338,2025-12-14,Running Shoes,Clothing,Lucknow,North,5,3774,2242.3,CUS-0182,Debit Card
+ORD-000339,2025-07-29,Cookware Set,Home & Kitchen,Jaipur,North,10,4856,3742.22,CUS-0125,Credit Card
+ORD-000340,2023-03-06,Study Desk,Furniture,Bhubaneswar,East,2,7320,5126.63,CUS-0208,Cash
+ORD-000341,2023-01-20,Cookware Set,Home & Kitchen,Hyderabad,South,3,5699,3208.0,CUS-0043,Cash
+ORD-000342,2023-07-15,Cookware Set,Home & Kitchen,Bhubaneswar,East,9,4513,3069.5,CUS-0022,Credit Card
+ORD-000343,2024-07-09,Office Chair,Furniture,Bhopal,Central,1,11770,8007.84,CUS-0039,Debit Card
+ORD-000344,2024-10-06,Running Shoes,Clothing,Kolkata,East,1,2069,1223.3,CUS-0107,Net Banking
+ORD-000345,2024-09-04,USB-C Charger,Electronics,Bhopal,Central,3,1215,927.82,CUS-0289,Credit Card
+ORD-000346,2024-11-10,Notebook Pack,Stationery,Bengaluru,South,7,496,375.08,CUS-0072,UPI
+ORD-000347,2025-06-14,Running Shoes,Clothing,Bhopal,Central,4,4633,2605.37,CUS-0039,Debit Card
+ORD-000348,2024-10-30,Notebook Pack,Stationery,Kolkata,East,1,454,291.12,CUS-0325,Debit Card
+ORD-000349,2025-02-07,Cotton T-Shirt,Clothing,Chennai,South,7,633,399.95,CUS-0096,Net Banking
+ORD-000350,2024-08-27,Backpack,Accessories,Bengaluru,South,4,1251,910.23,CUS-0038,UPI
+ORD-000351,2023-11-12,Study Desk,Furniture,Lucknow,North,7,12225,8724.81,CUS-0163,Debit Card
+ORD-000352,2025-06-29,Bluetooth Speaker,Electronics,Jaipur,North,6,1221,936.36,CUS-0139,UPI
+ORD-000353,2025-11-15,USB-C Charger,Electronics,Jaipur,North,7,783,508.27,CUS-0053,UPI
+ORD-000354,2024-10-26,Bluetooth Speaker,Electronics,Ahmedabad,West,7,3470,1982.77,CUS-0007,Debit Card
+ORD-000355,2024-05-12,Cookware Set,Home & Kitchen,Bengaluru,South,10,2493,1786.77,CUS-0267,Credit Card
+ORD-000356,2024-09-08,Backpack,Accessories,Bengaluru,South,5,1594,927.6,CUS-0253,Credit Card
+ORD-000357,2024-09-05,Bluetooth Speaker,Electronics,Lucknow,North,8,2980,1828.14,CUS-0040,Debit Card
+ORD-000358,2024-02-05,Study Desk,Furniture,Mumbai,West,8,17811,12356.52,CUS-0055,Credit Card
+ORD-000359,2025-02-17,Study Desk,Furniture,Delhi,North,6,12483,7819.48,CUS-0226,Debit Card
+ORD-000360,2024-02-16,Cookware Set,Home & Kitchen,Bhubaneswar,East,8,2915,1804.68,CUS-0161,Credit Card
+ORD-000361,2025-10-02,Cookware Set,Home & Kitchen,Ahmedabad,West,10,4187,3010.54,CUS-0125,Debit Card
+ORD-000362,2024-02-14,Cookware Set,Home & Kitchen,Pune,West,10,5018,3181.18,CUS-0280,Credit Card
+ORD-000363,2025-08-03,Backpack,Accessories,Hyderabad,South,4,1010,776.88,CUS-0225,Debit Card
+ORD-000364,2025-04-17,Desk Lamp,Home & Kitchen,Jaipur,North,8,2377,1770.84,CUS-0072,Debit Card
+ORD-000365,2025-05-16,Office Chair,Furniture,Pune,West,7,9895,5793.06,CUS-0038,Cash
+ORD-000366,2025-11-03,Notebook Pack,Stationery,Chennai,South,7,448,287.7,CUS-0279,UPI
+ORD-000367,2023-06-24,Water Bottle,Home & Kitchen,Bhopal,Central,2,799,548.58,CUS-0128,Debit Card
+ORD-000368,2025-03-29,USB-C Charger,Electronics,Bhubaneswar,East,6,1654,926.55,CUS-0221,UPI
+ORD-000369,2025-11-28,Wireless Mouse,Electronics,Jaipur,North,9,764,459.21,CUS-0298,Net Banking
+ORD-000370,2025-10-21,Office Chair,Furniture,Chennai,South,3,7564,4840.66,CUS-0177,UPI
+ORD-000371,2023-06-25,Cotton T-Shirt,Clothing,Jaipur,North,2,702,453.26,CUS-0073,Debit Card
+ORD-000372,2025-12-03,Study Desk,Furniture,Ahmedabad,West,8,13460,9830.94,CUS-0179,Cash
+ORD-000373,2024-10-15,Bluetooth Speaker,Electronics,Chennai,South,2,4157,2952.53,CUS-0154,UPI
+ORD-000374,2023-08-12,Desk Lamp,Home & Kitchen,Jaipur,North,3,746,556.0,CUS-0125,Net Banking
+ORD-000375,2025-05-23,USB-C Charger,Electronics,Hyderabad,South,8,727,455.19,CUS-0119,Cash
+ORD-000376,2025-06-04,Backpack,Accessories,Lucknow,North,7,1663,1159.63,CUS-0015,Net Banking
+ORD-000377,2023-01-10,Office Chair,Furniture,Chennai,South,4,9351,6066.9,CUS-0106,Debit Card
+ORD-000378,2024-01-18,Desk Lamp,Home & Kitchen,Jaipur,North,6,1882,1079.14,CUS-0167,Credit Card
+ORD-000379,2025-09-29,Cotton T-Shirt,Clothing,Jaipur,North,9,668,470.45,CUS-0328,Debit Card
+ORD-000380,2023-08-22,Notebook Pack,Stationery,Bengaluru,South,6,462,295.81,CUS-0181,Cash
+ORD-000381,2024-09-01,Notebook Pack,Stationery,Lucknow,North,10,566,398.99,CUS-0303,UPI
+ORD-000382,2024-09-17,Backpack,Accessories,Lucknow,North,2,2182,1259.25,CUS-0094,Debit Card
+ORD-000383,2023-10-10,Desk Lamp,Home & Kitchen,Lucknow,North,10,1746,1116.3,CUS-0197,Cash
+ORD-000384,2023-12-21,USB-C Charger,Electronics,Chennai,South,9,1701,1145.79,CUS-0086,Cash
+ORD-000385,2025-07-12,Study Desk,Furniture,Lucknow,North,10,9065,5641.63,CUS-0028,Debit Card
+ORD-000386,2025-02-25,Wireless Mouse,Electronics,Chennai,South,9,639,380.13,CUS-0259,Cash
+ORD-000387,2025-06-28,Cookware Set,Home & Kitchen,Bhubaneswar,East,8,5828,3762.53,CUS-0086,UPI
+ORD-000388,2024-08-21,Notebook Pack,Stationery,Delhi,North,1,557,403.85,CUS-0141,Credit Card
+ORD-000389,2025-10-11,Running Shoes,Clothing,Pune,West,9,3177,2317.84,CUS-0262,UPI
+ORD-000390,2025-01-21,Notebook Pack,Stationery,Jaipur,North,9,287,209.02,CUS-0022,Cash
+ORD-000391,2024-05-21,Running Shoes,Clothing,Mumbai,West,5,5282,3029.52,CUS-0017,Cash
+ORD-000392,2023-08-29,Study Desk,Furniture,Ahmedabad,West,4,7425,4833.57,CUS-0108,Net Banking
+ORD-000393,2025-05-26,Desk Lamp,Home & Kitchen,Ahmedabad,West,3,2463,1757.29,CUS-0316,Credit Card
+ORD-000394,2024-12-19,Office Chair,Furniture,Mumbai,West,9,11098,6255.41,CUS-0144,Net Banking
+ORD-000395,2024-08-22,Running Shoes,Clothing,Lucknow,North,5,4451,3450.28,CUS-0294,Debit Card
+ORD-000396,2025-04-22,Running Shoes,Clothing,Bhubaneswar,East,1,2580,1499.46,CUS-0142,Credit Card
+ORD-000397,2024-10-21,Desk Lamp,Home & Kitchen,Lucknow,North,4,1211,706.78,CUS-0347,Cash
+ORD-000398,2025-04-28,Cotton T-Shirt,Clothing,Lucknow,North,7,991,689.19,CUS-0232,UPI
+ORD-000399,2024-07-23,Backpack,Accessories,Jaipur,North,6,2550,1704.91,CUS-0233,Cash
+ORD-000400,2023-07-10,Water Bottle,Home & Kitchen,Kolkata,East,8,252,188.96,CUS-0326,Debit Card
+ORD-000401,2025-05-29,Bluetooth Speaker,Electronics,Hyderabad,South,4,2829,,CUS-0254,Debit Card
+ORD-000402,2023-09-25,Water Bottle,Home & Kitchen,Pune,West,10,595,402.15,CUS-0249,Debit Card
+ORD-000403,2025-07-30,Backpack,Accessories,Delhi,North,1,1088,623.32,CUS-0064,Credit Card
+ORD-000404,2025-05-26,Cotton T-Shirt,Clothing,Chennai,South,4,400,311.25,CUS-0068,Debit Card
+ORD-000405,2024-05-27,USB-C Charger,Electronics,Pune,West,2,591,414.03,CUS-0191,Credit Card
+ORD-000406,2024-04-24,Wireless Mouse,Electronics,Bengaluru,South,7,1140,707.1,CUS-0336,UPI
+ORD-000407,2023-06-09,Desk Lamp,Home & Kitchen,Jaipur,North,3,702,420.56,CUS-0304,Credit Card
+ORD-000408,2024-12-04,Running Shoes,Clothing,Bhubaneswar,East,2,5445,3006.38,CUS-0217,Credit Card
+ORD-000409,2023-07-29,Cotton T-Shirt,Clothing,Jaipur,North,2,634,404.56,CUS-0161,Debit Card
+ORD-000410,2023-09-30,Study Desk,Furniture,Lucknow,North,3,12270,8931.28,CUS-0036,Net Banking
+ORD-000411,2025-06-20,Notebook Pack,Stationery,Delhi,North,6,462,323.17,CUS-0110,Credit Card
+ORD-000412,2023-06-27,Cookware Set,Home & Kitchen,Kolkata,East,2,5424,4056.02,CUS-0072,UPI
+ORD-000413,2025-05-29,Notebook Pack,Stationery,Bhopal,Central,6,346,218.28,CUS-0072,Credit Card
+ORD-000414,2024-08-06,Study Desk,Furniture,Bhubaneswar,East,1,7380,4480.24,CUS-0338,Debit Card
+ORD-000415,2025-03-13,Office Chair,Furniture,Hyderabad,South,5,9471,6318.96,CUS-0331,UPI
+ORD-000416,2025-10-20,Office Chair,Furniture,Chennai,South,10,7661,4412.21,CUS-0037,Net Banking
+ORD-000417,2025-03-03,Wireless Mouse,Electronics,Ahmedabad,West,10,1456,906.78,CUS-0216,Debit Card
+ORD-000418,2023-05-30,Running Shoes,Clothing,Bhubaneswar,East,1,3215,2332.25,CUS-0301,UPI
+ORD-000419,2023-05-04,Wireless Mouse,Electronics,Pune,West,7,720,402.6,CUS-0260,Debit Card
+ORD-000420,2025-05-17,Backpack,Accessories,Bhopal,Central,7,2952,2144.44,CUS-0043,Net Banking
+ORD-000421,2024-09-26,Running Shoes,Clothing,Kolkata,East,2,3050,1872.14,CUS-0262,Credit Card
+ORD-000422,2023-05-16,USB-C Charger,Electronics,Hyderabad,South,5,1069,684.02,CUS-0224,Credit Card
+ORD-000423,2023-08-26,Wireless Mouse,Electronics,Mumbai,West,8,588,448.45,CUS-0314,Net Banking
+ORD-000424,2023-12-26,Wireless Mouse,Electronics,Pune,West,2,1182,851.74,CUS-0007,Credit Card
+ORD-000425,2024-12-11,Desk Lamp,Home & Kitchen,Delhi,North,9,1035,687.42,CUS-0265,Debit Card
+ORD-000426,2024-07-04,USB-C Charger,Electronics,Ahmedabad,West,2,659,476.09,CUS-0016,Debit Card
+ORD-000427,2023-06-07,Cookware Set,Home & Kitchen,Pune,West,8,2323,1418.14,CUS-0234,Net Banking
+ORD-000428,2023-12-08,Water Bottle,Home & Kitchen,Delhi,North,6,761,568.96,CUS-0081,Debit Card
+ORD-000429,2024-04-12,Bluetooth Speaker,Electronics,Kolkata,East,9,3961,2837.02,CUS-0002,UPI
+ORD-000430,2025-02-23,Wireless Mouse,Electronics,Mumbai,West,3,547,360.2,CUS-0092,UPI
+ORD-000431,2024-05-23,Running Shoes,Clothing,Bhopal,Central,7,5235,3149.58,CUS-0164,Debit Card
+ORD-000432,2023-04-18,Bluetooth Speaker,Electronics,Kolkata,East,3,2727,1574.74,CUS-0115,Net Banking
+ORD-000433,2024-08-01,Wireless Mouse,Electronics,Bengaluru,South,5,570,428.47,CUS-0168,UPI
+ORD-000434,2024-08-20,Running Shoes,Clothing,Chennai,South,10,1865,1184.0,CUS-0156,Net Banking
+ORD-000435,2025-10-07,Office Chair,Furniture,Chennai,South,4,7516,5156.64,CUS-0280,Credit Card
+ORD-000436,2024-12-10,USB-C Charger,Electronics,Delhi,North,1,1239,688.26,CUS-0172,UPI
+ORD-000437,2025-12-21,Backpack,Accessories,Bengaluru,South,4,2159,1239.07,CUS-0215,Cash
+ORD-000438,2023-03-31,Wireless Mouse,Electronics,Lucknow,North,4,1228,754.43,CUS-0267,Cash
+ORD-000439,2023-06-23,Desk Lamp,Home & Kitchen,Ahmedabad,West,10,1638,1268.05,CUS-0049,Net Banking
+ORD-000440,2023-05-08,USB-C Charger,Electronics,Bhubaneswar,East,7,1207,684.62,CUS-0340,Credit Card
+ORD-000441,2025-03-15,Office Chair,Furniture,Pune,West,6,6638,4950.02,CUS-0163,Cash
+ORD-000442,2023-10-06,Study Desk,Furniture,Mumbai,West,10,7223,5540.17,CUS-0056,Credit Card
+ORD-000443,2025-04-12,Bluetooth Speaker,Electronics,Lucknow,North,2,3041,1998.52,CUS-0275,Debit Card
+ORD-000444,2023-09-03,Office Chair,Furniture,Chennai,South,2,7025,4612.4,CUS-0081,Debit Card
+ORD-000445,2024-11-02,Desk Lamp,Home & Kitchen,Bhopal,Central,3,1935,1082.2,CUS-0047,Credit Card
+ORD-000446,2024-09-04,Water Bottle,Home & Kitchen,Bengaluru,South,5,775,434.98,CUS-0090,UPI
+ORD-000447,2023-07-28,Cookware Set,Home & Kitchen,Chennai,South,3,3846,2199.09,CUS-0063,UPI
+ORD-000448,2025-03-31,Wireless Mouse,Electronics,Mumbai,West,6,633,377.0,CUS-0323,UPI
+ORD-000449,2023-06-03,Notebook Pack,Stationery,Kolkata,East,1,282,214.6,CUS-0034,Credit Card
+ORD-000450,2024-11-10,Backpack,Accessories,Chennai,South,2,1427,815.04,CUS-0022,Cash
+ORD-000451,2025-03-19,Wireless Mouse,Electronics,Lucknow,North,8,1446,986.16,CUS-0016,Cash
+ORD-000452,2024-01-19,Backpack,Accessories,Bengaluru,South,5,1607,1014.67,CUS-0144,Cash
+ORD-000453,2024-05-18,USB-C Charger,Electronics,Delhi,North,5,1657,1147.32,CUS-0256,Cash
+ORD-000454,2025-02-23,Running Shoes,Clothing,Chennai,South,3,2299,1310.83,CUS-0215,Credit Card
+ORD-000455,2023-02-09,Backpack,Accessories,Hyderabad,South,7,1920,1334.54,CUS-0184,Cash
+ORD-000456,2025-10-25,Running Shoes,Clothing,Chennai,South,6,4618,3509.29,CUS-0199,Debit Card
+ORD-000457,2023-03-02,USB-C Charger,Electronics,Delhi,North,5,1053,723.77,CUS-0030,Cash
+ORD-000458,2023-07-25,Running Shoes,Clothing,Ahmedabad,West,4,3706,2868.5,CUS-0337,Credit Card
+ORD-000459,2024-03-25,Study Desk,Furniture,Hyderabad,South,10,6916,5019.16,CUS-0199,Debit Card
+ORD-000460,2025-01-04,USB-C Charger,Electronics,Lucknow,North,10,884,606.67,CUS-0015,Debit Card
+ORD-000461,2024-01-21,Notebook Pack,Stationery,Kolkata,East,8,222,150.85,CUS-0278,Debit Card
+ORD-000462,2024-04-21,USB-C Charger,Electronics,Chennai,South,10,477,272.25,CUS-0113,UPI
+ORD-000463,2024-02-17,Running Shoes,Clothing,Chennai,South,3,1805,1130.47,CUS-0175,Credit Card
+ORD-000464,2023-10-18,Water Bottle,Home & Kitchen,Delhi,North,2,272,158.84,CUS-0270,Debit Card
+ORD-000465,2025-03-21,Bluetooth Speaker,Electronics,Ahmedabad,West,10,4085,3131.73,CUS-0052,Debit Card
+ORD-000466,2025-06-13,Study Desk,Furniture,Ahmedabad,West,8,8235,6377.58,CUS-0333,Debit Card
+ORD-000467,2024-12-31,USB-C Charger,Electronics,Bhopal,Central,4,1550,1099.75,CUS-0341,Net Banking
+ORD-000468,2024-08-26,USB-C Charger,Electronics,Bengaluru,South,3,1028,738.95,CUS-0091,UPI
+ORD-000469,2023-03-08,Desk Lamp,Home & Kitchen,Kolkata,East,3,1501,1119.26,CUS-0309,Debit Card
+ORD-000470,2025-10-13,Notebook Pack,Stationery,Mumbai,West,3,477,324.4,CUS-0170,UPI
+ORD-000471,2023-07-01,Office Chair,Furniture,Ahmedabad,West,6,7117,4189.17,CUS-0229,UPI
+ORD-000472,2024-12-18,Study Desk,Furniture,Mumbai,West,5,10088,7156.73,CUS-0056,UPI
+ORD-000473,2023-12-07,Wireless Mouse,Electronics,Bengaluru,South,7,948,681.13,CUS-0253,Cash
+ORD-000474,2025-09-08,Water Bottle,Home & Kitchen,Hyderabad,South,10,634,363.49,CUS-0334,Credit Card
+ORD-000475,2023-03-10,USB-C Charger,Electronics,Chennai,South,5,550,403.6,CUS-0011,Debit Card
+ORD-000476,2025-02-07,Study Desk,Furniture,Jaipur,North,3,7215,4535.46,CUS-0039,Net Banking
+ORD-000477,2025-09-15,Bluetooth Speaker,Electronics,Ahmedabad,West,1,3633,2821.44,CUS-0221,Credit Card
+ORD-000478,2024-11-09,Notebook Pack,Stationery,Bengaluru,South,4,230,129.33,CUS-0098,Cash
+ORD-000479,2024-06-27,Desk Lamp,Home & Kitchen,Hyderabad,South,5,2178,1661.56,CUS-0153,Credit Card
+ORD-000480,2025-10-02,Bluetooth Speaker,Electronics,Delhi,North,3,2809,1914.35,CUS-0028,Debit Card
+ORD-000481,2025-09-10,Wireless Mouse,Electronics,Bengaluru,South,4,589,363.85,CUS-0050,UPI
+ORD-000482,2023-06-17,Office Chair,Furniture,Lucknow,North,8,9728,6003.31,CUS-0060,Debit Card
+ORD-000483,2024-06-26,Cookware Set,Home & Kitchen,Chennai,South,2,5806,4388.3,CUS-0329,Net Banking
+ORD-000484,2025-01-26,Cookware Set,Home & Kitchen,Lucknow,North,3,4839,3646.98,CUS-0229,UPI
+ORD-000485,2024-07-04,Study Desk,Furniture,Chennai,South,10,13619,8315.52,CUS-0032,Credit Card
+ORD-000486,2024-12-05,Desk Lamp,Home & Kitchen,Bhubaneswar,East,,898,511.6,CUS-0212,Net Banking
+ORD-000487,2025-12-06,Office Chair,Furniture,Hyderabad,South,7,4999,3716.17,CUS-0275,Cash
+ORD-000488,2025-03-19,Notebook Pack,Stationery,Mumbai,West,1,393,243.16,CUS-0258,Net Banking
+ORD-000489,2025-07-08,Running Shoes,Clothing,Kolkata,East,3,3007,1737.04,CUS-0086,Credit Card
+ORD-000490,2025-06-10,Office Chair,Furniture,Lucknow,North,4,4849,3139.13,CUS-0322,Credit Card
+ORD-000491,2023-05-18,Notebook Pack,Stationery,Pune,West,2,313,237.72,CUS-0199,Net Banking
+ORD-000492,2025-11-30,Cookware Set,Home & Kitchen,Hyderabad,South,8,4471,3339.94,CUS-0007,Net Banking
+ORD-000493,2025-04-28,Notebook Pack,Stationery,Hyderabad,South,3,550,355.58,CUS-0076,Net Banking
+ORD-000494,2023-07-25,Notebook Pack,Stationery,Kolkata,East,2,538,415.29,CUS-0289,UPI
+ORD-000495,2024-06-24,Study Desk,Furniture,Hyderabad,South,7,11633,8747.03,CUS-0336,Cash
+ORD-000496,2024-07-18,Notebook Pack,Stationery,Kolkata,East,7,392,218.98,CUS-0074,Net Banking
+ORD-000497,2025-03-21,Notebook Pack,Stationery,Bhubaneswar,East,6,505,324.41,CUS-0122,UPI
+ORD-000498,2023-02-11,Desk Lamp,Home & Kitchen,Chennai,South,6,1250,945.4,CUS-0156,Debit Card
+ORD-000499,2024-04-11,Study Desk,Furniture,Chennai,South,3,17406,12315.02,CUS-0154,Cash
+ORD-000500,2023-07-02,Water Bottle,Home & Kitchen,Pune,West,4,676,465.86,CUS-0227,Credit Card
+ORD-000501,2025-02-04,Cookware Set,Home & Kitchen,Bhopal,Central,1,5768,4179.97,CUS-0264,Credit Card
+ORD-000502,2023-10-05,Bluetooth Speaker,Electronics,Pune,West,9,4106,2736.91,CUS-0292,UPI
+ORD-000503,2024-05-25,USB-C Charger,Electronics,Mumbai,West,1,811,602.17,CUS-0234,UPI
+ORD-000504,2025-08-08,Water Bottle,Home & Kitchen,Bhopal,Central,9,453,277.7,CUS-0204,UPI
+ORD-000505,2025-07-02,Backpack,Accessories,Delhi,North,3,1890,1201.41,CUS-0243,Net Banking
+ORD-000506,2024-06-13,Running Shoes,Clothing,Ahmedabad,West,2,4620,2714.75,CUS-0146,UPI
+ORD-000507,2024-03-14,Cookware Set,Home & Kitchen,Delhi,North,4,3134,2339.15,CUS-0332,Credit Card
+ORD-000508,2025-11-17,Backpack,Accessories,Mumbai,West,1,2002,1401.13,CUS-0350,UPI
+ORD-000509,2023-01-18,Cotton T-Shirt,Clothing,Lucknow,North,4,1062,626.41,CUS-0130,Net Banking
+ORD-000510,2025-05-17,Study Desk,Furniture,Bhopal,Central,7,17622,12297.17,CUS-0179,Cash
+ORD-000511,2025-12-02,Study Desk,Furniture,Mumbai,West,10,13646,8453.61,CUS-0204,Net Banking
+ORD-000512,2025-02-05,Bluetooth Speaker,Electronics,Delhi,North,9,3295,2569.67,CUS-0332,Net Banking
+ORD-000513,2025-09-13,Notebook Pack,Stationery,Pune,West,2,302,213.64,CUS-0173,Debit Card
+ORD-000514,2024-09-03,Backpack,Accessories,Ahmedabad,West,4,2034,1240.87,CUS-0077,Net Banking
+ORD-000515,2025-04-07,Office Chair,Furniture,Delhi,North,6,11098,8292.23,CUS-0349,Credit Card
+ORD-000516,2024-08-28,Desk Lamp,Home & Kitchen,Delhi,North,5,2042,1356.7,CUS-0215,Cash
+ORD-000517,2024-01-24,Cookware Set,Home & Kitchen,Bhopal,Central,6,2089,1429.08,CUS-0114,Net Banking
+ORD-000518,2023-12-15,Backpack,Accessories,Chennai,South,9,2368,1578.7,CUS-0093,Debit Card
+ORD-000519,2024-01-10,Bluetooth Speaker,Electronics,Chennai,South,6,1724,1241.99,CUS-0336,UPI
+ORD-000520,2024-09-20,Office Chair,Furniture,Ahmedabad,West,7,6329,4564.27,CUS-0170,Debit Card
+ORD-000521,2023-08-30,Study Desk,Furniture,Kolkata,East,8,10817,7103.14,CUS-0028,Net Banking
+ORD-000522,2024-02-03,Notebook Pack,Stationery,Kolkata,East,9,186,122.5,CUS-0062,Cash
+ORD-000523,2023-11-05,Running Shoes,Clothing,Pune,West,3,5184,2915.66,CUS-0103,Debit Card
+ORD-000524,2024-01-05,Cookware Set,Home & Kitchen,Kolkata,East,2,5548,3234.16,CUS-0250,Debit Card
+ORD-000525,2023-01-10,Backpack,Accessories,Lucknow,North,8,2183,1519.23,CUS-0141,Credit Card
+ORD-000526,2023-06-30,USB-C Charger,Electronics,Kolkata,East,3,724,479.72,CUS-0315,Cash
+ORD-000527,2025-09-04,Backpack,Accessories,Bengaluru,South,7,2552,1655.42,CUS-0003,UPI
+ORD-000528,2024-10-21,Running Shoes,Clothing,Mumbai,West,9,4856,3731.91,CUS-0098,UPI
+ORD-000529,2024-04-08,Backpack,Accessories,Delhi,North,6,3466,2491.11,CUS-0160,Credit Card
+ORD-000530,2023-12-09,Bluetooth Speaker,Electronics,Bengaluru,South,2,3261,2235.07,CUS-0024,Debit Card
+ORD-000531,2025-12-09,Study Desk,Furniture,Chennai,South,6,17924,12003.1,CUS-0223,Credit Card
+ORD-000532,2023-12-04,Water Bottle,Home & Kitchen,Chennai,South,7,617,445.8,CUS-0010,Credit Card
+ORD-000533,2023-02-14,Office Chair,Furniture,Bhopal,Central,10,5574,3336.45,CUS-0259,Credit Card
+ORD-000534,2023-03-18,Bluetooth Speaker,Electronics,Ahmedabad,West,7,4112,2876.86,CUS-0328,Debit Card
+ORD-000535,2023-04-09,Running Shoes,Clothing,Kolkata,East,2,2198,1509.15,CUS-0335,UPI
+ORD-000536,2025-02-17,Wireless Mouse,Electronics,Bhopal,Central,2,618,399.14,CUS-0281,Debit Card
+ORD-000537,2023-01-20,Cotton T-Shirt,Clothing,Bhopal,Central,5,556,332.08,CUS-0216,UPI
+ORD-000538,2023-10-08,Backpack,Accessories,Hyderabad,South,7,2005,1389.95,CUS-0054,Net Banking
+ORD-000539,2023-08-06,Desk Lamp,Home & Kitchen,Kolkata,East,8,941,578.74,CUS-0102,Net Banking
+ORD-000540,2024-02-18,Office Chair,Furniture,Pune,West,6,11311,7582.03,CUS-0210,Debit Card
+ORD-000541,2024-03-01,USB-C Charger,Electronics,Delhi,North,8,1522,1010.85,CUS-0170,Credit Card
+ORD-000542,2023-08-15,Wireless Mouse,Electronics,Delhi,North,10,1187,677.15,CUS-0343,Cash
+ORD-000543,2023-07-27,USB-C Charger,Electronics,Jaipur,North,5,1447,820.83,CUS-0330,Credit Card
+ORD-000544,2023-07-24,Cotton T-Shirt,Clothing,Pune,West,3,670,440.05,CUS-0021,Debit Card
+ORD-000545,2023-08-26,Water Bottle,Home & Kitchen,Bhubaneswar,East,2,570,369.35,CUS-0024,UPI
+ORD-000546,2025-01-02,USB-C Charger,Electronics,Bhubaneswar,East,8,1725,1016.4,CUS-0319,Debit Card
+ORD-000547,2024-01-10,Desk Lamp,Home & Kitchen,,North,2,1463,1078.88,CUS-0206,Cash
+ORD-000548,2025-09-06,Cotton T-Shirt,Clothing,Pune,West,7,794,562.69,CUS-0333,Credit Card
+ORD-000549,2023-11-23,Bluetooth Speaker,Electronics,Lucknow,North,2,4051,2904.87,CUS-0214,Net Banking
+ORD-000550,2025-02-16,Cotton T-Shirt,Clothing,Kolkata,East,6,1094,711.95,CUS-0314,UPI
+ORD-000551,2025-09-26,Backpack,Accessories,Bhopal,Central,2,1435,948.69,CUS-0211,Cash
+ORD-000552,2023-01-26,Wireless Mouse,Electronics,Jaipur,North,9,767,537.39,CUS-0296,Net Banking
+ORD-000553,2025-12-07,Office Chair,Furniture,Bhubaneswar,East,10,11652,7315.23,CUS-0049,Cash
+ORD-000554,2025-02-27,Backpack,Accessories,Bhopal,Central,3,1918,1267.5,CUS-0286,Net Banking
+ORD-000555,2025-11-01,Wireless Mouse,Electronics,Delhi,North,8,1158,885.76,CUS-0254,Credit Card
+ORD-000556,2024-07-23,Bluetooth Speaker,Electronics,Chennai,South,1,2513,1521.38,CUS-0260,Credit Card
+ORD-000557,2024-04-26,Running Shoes,Clothing,Bhubaneswar,East,2,4901,3150.14,CUS-0236,Cash
+ORD-000558,2025-07-04,Notebook Pack,Stationery,Chennai,South,6,195,145.67,CUS-0061,Cash
+ORD-000559,2025-04-24,Desk Lamp,Home & Kitchen,Bhubaneswar,East,1,736,,CUS-0286,Net Banking
+ORD-000560,2024-09-15,Wireless Mouse,Electronics,Jaipur,North,9,1310,902.55,CUS-0288,Credit Card
+ORD-000561,2025-01-14,Backpack,Accessories,Bhubaneswar,East,1,2768,2127.43,CUS-0115,Cash
+ORD-000562,2025-01-14,Water Bottle,Home & Kitchen,Hyderabad,South,8,884,608.18,CUS-0059,UPI
+ORD-000563,2024-08-20,Backpack,Accessories,Mumbai,West,9,908,570.69,CUS-0268,Debit Card
+ORD-000564,2025-10-05,Desk Lamp,Home & Kitchen,Jaipur,North,3,793,599.73,CUS-0210,UPI
+ORD-000565,2025-03-15,Study Desk,Furniture,Kolkata,East,4,9209,5462.18,CUS-0235,Credit Card
+ORD-000566,2023-04-06,Desk Lamp,Home & Kitchen,Ahmedabad,West,10,920,666.21,CUS-0064,Cash
+ORD-000567,2023-10-03,Cotton T-Shirt,Clothing,Bhubaneswar,East,8,1003,772.23,CUS-0003,Net Banking
+ORD-000568,2025-09-16,Desk Lamp,Home & Kitchen,Delhi,North,9,1833,1402.47,CUS-0091,Net Banking
+ORD-000569,2024-10-21,USB-C Charger,Electronics,Bhopal,Central,9,662,379.87,CUS-0197,Cash
+ORD-000570,2025-03-25,Notebook Pack,Stationery,Bhopal,Central,6,540,327.83,CUS-0151,Cash
+ORD-000571,2025-11-15,USB-C Charger,Electronics,Lucknow,North,5,1245,857.28,CUS-0281,Debit Card
+ORD-000572,2024-02-16,Desk Lamp,Home & Kitchen,Bhopal,Central,4,1833,1274.84,CUS-0320,Debit Card
+ORD-000573,2023-12-31,Backpack,Accessories,Ahmedabad,West,9,1443,1119.35,CUS-0278,Debit Card
+ORD-000574,2025-09-10,Desk Lamp,Home & Kitchen,Jaipur,North,10,2258,1424.83,CUS-0293,Cash
+ORD-000575,2025-05-15,Backpack,Accessories,Bhopal,Central,1,3086,1900.25,CUS-0268,UPI
+ORD-000576,2023-04-26,Wireless Mouse,Electronics,Bengaluru,South,4,648,364.31,CUS-0137,Credit Card
+ORD-000577,2023-05-08,Study Desk,Furniture,Bhubaneswar,East,5,10105,5898.07,CUS-0105,Net Banking
+ORD-000578,2024-04-04,Wireless Mouse,Electronics,Ahmedabad,West,9,1333,871.91,CUS-0200,Credit Card
+ORD-000579,2023-04-07,Running Shoes,Clothing,Bhopal,Central,7,4156,2948.16,CUS-0199,Cash
+ORD-000580,2024-05-29,Backpack,Accessories,Ahmedabad,West,4,3161,1777.67,CUS-0318,Cash
+ORD-000581,2025-01-23,Office Chair,Furniture,Bhubaneswar,East,10,10272,7325.94,CUS-0280,Net Banking
+ORD-000582,2023-12-30,Office Chair,Furniture,Bhopal,Central,2,6085,3758.47,CUS-0096,Credit Card
+ORD-000583,2025-05-27,Desk Lamp,Home & Kitchen,Hyderabad,South,5,944,601.1,CUS-0285,Debit Card
+ORD-000584,2023-01-12,USB-C Charger,Electronics,Lucknow,North,6,1596,1188.35,CUS-0239,Credit Card
+ORD-000585,2023-04-15,Wireless Mouse,Electronics,Lucknow,North,10,1450,905.1,CUS-0339,Debit Card
+ORD-000586,2024-10-12,Cotton T-Shirt,Clothing,Kolkata,East,9,963,608.96,CUS-0113,Credit Card
+ORD-000587,2025-04-06,Running Shoes,Clothing,Jaipur,North,2,5938,3483.56,CUS-0179,Credit Card
+ORD-000588,2024-08-24,Office Chair,Furniture,Bhubaneswar,East,4,7218,4519.52,CUS-0317,Net Banking
+ORD-000589,2023-01-19,Cotton T-Shirt,Clothing,Hyderabad,South,2,1170,907.52,CUS-0343,Debit Card
+ORD-000590,2024-05-14,Cotton T-Shirt,Clothing,Mumbai,West,1,1057,730.55,CUS-0350,Debit Card
+ORD-000591,2024-08-02,Cookware Set,Home & Kitchen,Jaipur,North,1,4961,3021.33,CUS-0265,Debit Card
+ORD-000592,2024-08-30,Running Shoes,Clothing,Hyderabad,South,4,5450,3607.71,CUS-0165,Net Banking
+ORD-000593,2025-12-28,Bluetooth Speaker,Electronics,Jaipur,North,1,1885,1458.0,CUS-0321,UPI
+ORD-000594,2025-05-18,Office Chair,Furniture,Bhubaneswar,East,2,9656,7028.83,CUS-0106,Net Banking
+ORD-000595,2023-05-28,Desk Lamp,Home & Kitchen,Bhopal,Central,3,2287,1486.79,CUS-0013,Cash
+ORD-000596,2023-04-22,Desk Lamp,Home & Kitchen,Ahmedabad,West,3,777,442.99,CUS-0129,Net Banking
+ORD-000597,2025-04-14,Bluetooth Speaker,Electronics,Kolkata,East,7,2132,1619.31,CUS-0231,Cash
+ORD-000598,2023-08-31,Cookware Set,Home & Kitchen,Ahmedabad,West,9,1938,1239.52,CUS-0004,Net Banking
+ORD-000599,2023-05-29,Bluetooth Speaker,Electronics,Bhopal,Central,6,3598,2016.57,CUS-0258,UPI
+ORD-000600,2024-07-30,Study Desk,Furniture,Bhubaneswar,East,8,10937,7541.17,CUS-0196,Cash
+ORD-000307,2023-01-07,Desk Lamp,Home & Kitchen,Delhi,North,4,1510,918.87,CUS-0297,UPI
+ORD-000150,2025-07-20,Cookware Set,Home & Kitchen,Delhi,North,6,3966,2670.75,CUS-0345,Debit Card
+ORD-000310,2023-09-30,Cookware Set,Home & Kitchen,Bengaluru,South,6,2457,1737.17,CUS-0061,Credit Card
+ORD-000387,2025-06-28,Cookware Set,Home & Kitchen,Bhubaneswar,East,8,5828,3762.53,CUS-0086,UPI
+ORD-000012,2024-03-08,Wireless Mouse,Electronics,Ahmedabad,West,10,910,556.54,CUS-0162,Credit Card
